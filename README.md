@@ -1,4 +1,6 @@
 # Cell Annotator
+A specialised annotation software for high-resolution medical images (e.g. .SVS files), for cell categorisation and exportability. A packaged installer is available in **Releases** 
+Annotation data can be exported for use in machine learning for the automatic detection of cells.
 
 ## Python environment
 
